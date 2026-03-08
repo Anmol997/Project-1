@@ -1,0 +1,248 @@
+@font-face {
+    font-family: IBM;
+    src: url(/Fonts/IBMPlexSerif-Regular.ttf);
+}
+@font-face {
+    font-family: JJK;
+    src: url(Fonts/Jujutsu\ Kaisen.ttf);
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body,html{
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    overflow-x: hidden;
+    font-family: IBM;
+    scroll-behavior: smooth;
+}
+.main{
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.8),rgba(0,0,0,0.2)),url(/Images/warrior-gazing-lanterns-mountains.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+nav{
+    position: sticky;
+    top: 0;
+    height: 100px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: transparent;
+}
+.logo{
+    font-size: 28px;
+    font-weight: bold;
+    color: #ff2e88;
+    margin-left: 10px;
+}
+.nav-links ul{
+    display: flex;
+    gap: 40px;
+}
+.nav-links ul li{
+    list-style: none;
+}
+.nav-links ul li a{ 
+    position: relative;
+    list-style: none;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.4s linear;
+    text-decoration: none;
+    color:white;
+}
+.nav-links ul li a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background-color: #ff2e88;
+    transition: width 0.3s ease;
+}
+
+
+.nav-links ul li a:hover::after{
+    width: 100%;
+}
+.center{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+
+}
+.center h1{
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.center h2{
+    font-size: 18px;
+    color: #cbd5e1;
+    margin-bottom: 20px;
+}
+.center button{
+    font-size: 14px;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: #ff2e88;
+    color: white;
+    border: none;
+    font-family: IBM;
+    cursor: pointer;
+}
+.center button:hover{
+    background-color: #ff4da6;
+}
+ul li:hover{
+    color: #ff2e88;
+}
+.center button:hover{
+    transform: scale(1.08);
+    box-shadow: 0 0 20px rgba(255,46,136,0.6);
+}
+.hero{
+    background-color: #111;
+    padding: 0px 20px;
+}
+
+.card img{
+    object-fit: cover;
+    width: 100%;
+    height: 350px;
+    border-radius: 10px;
+}   
+.card{
+    border-radius: 10px;
+    text-align: center;
+    background-color: bisque;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+    padding: 0px 4px 10px 4px;
+    transition: transform 0.3s ease ,box-shadow 0.3s ease;
+    overflow: hidden;
+    cursor: pointer;
+    color: black;
+}
+.card:hover{
+    transform: scale(1.1) translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    transform-origin: center;
+    overflow: hidden;
+}
+.card button{
+     font-size: 12px;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: #ff2e88;
+    color: white;
+    border: none;
+    font-family: IBM;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.card button:hover{
+    transform: scale(1.1);
+}
+.card h2{
+    margin: 10px 10px;
+}
+.anime-grid{
+    display: grid;
+    grid-template-columns: repeat(4 ,1fr);
+    gap: 50px;
+    padding: 20px;
+}
+.hero h1{
+    text-align: center;
+    color: white;
+    margin: 10px;
+    text-decoration: underline;
+}
+.search-box input{
+    width: 200px;
+    border-radius: 20px;
+    font-size: 16px;
+    padding: 6px 12px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    background: transparent;
+    border: none;
+    color: white;
+}
+.search-box img{
+    width: 20px;
+    filter: invert(1);
+    cursor: pointer;
+}
+.search-box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border-radius: 25px;
+    padding: 6px 10px;
+    background: #1a1a1a;
+}
+input:focus{
+    outline: none;
+    border: 2px solid #ff2e88;
+}
+.card h3{
+    margin: 5px 10px;
+    text-align: center;
+}
+.hero-banner{
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    flex-direction: column;
+    color: white;
+    height: 90vh;
+    background-image:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.2)),url(/Images/Gojo.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 150px 100px 100px 100px;
+    gap: 30px;
+}
+.hero-banner h1{
+    font-family: JJK;
+    display: block;
+    font-size: 84px;
+    text-align: center;
+}
+.hero-banner p{
+    font-size: 18px;
+    color: #d1d5db;
+}
+.hero-banner .btn{
+    display: flex;
+    gap: 15px;
+}
+.btn button{
+    padding: 12px 24px;
+    border-radius: 15px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    border: 2px solid #ffffff;
+}
+.btn button:hover{
+    background-color: #ef4444;
+    box-shadow: 0 0 20px #ef4444;
+}
